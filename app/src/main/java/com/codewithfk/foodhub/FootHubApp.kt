@@ -1,6 +1,7 @@
 package com.codewithfk.foodhub
 
 import android.app.Application
+import com.codewithfk.foodhub.data.FoodHubSession
 import com.codewithfk.foodhub.notification.FoodHubNotificationManager
 import dagger.hilt.android.HiltAndroidApp
 import javax.inject.Inject
@@ -14,5 +15,8 @@ class FootHubApp : Application() {
         super.onCreate()
         foodHubNotificationManager.createChannels()
         foodHubNotificationManager.getAndStoreToken()
+
+        val session = FoodHubSession(this)
+        session.clearSession()
     }
 }

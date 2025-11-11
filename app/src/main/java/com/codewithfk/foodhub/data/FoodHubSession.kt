@@ -29,4 +29,8 @@ class FoodHubSession(val context: Context) {
         }
         return null
     }
+    fun clearSession() {
+        sharedPres.edit().clear().apply()
+    }
+
 }

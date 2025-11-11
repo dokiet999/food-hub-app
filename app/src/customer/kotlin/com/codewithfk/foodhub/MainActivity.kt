@@ -215,7 +215,7 @@ class MainActivity : BaseFoodHubActivity() {
                                                 )
 
                                                 if (item.route == Cart && cartItemSize.value > 0) {
-                                                   ItemCount(cartItemSize.value)
+                                                    ItemCount(cartItemSize.value)
                                                 }
                                                 if(item.route == Notification && unreadCount.value > 0) {
                                                     ItemCount(unreadCount.value)
